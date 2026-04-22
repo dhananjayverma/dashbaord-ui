@@ -305,13 +305,11 @@ body::after {
 
 .hero-panel {
     margin: 0;
-    padding: 8px 14px;
+    padding: 20px 14px;
     border-radius: 18px;
-    background:
-        radial-gradient(circle at top right, rgba(132, 250, 176, 0.18), transparent 28%),
-        linear-gradient(135deg, rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.4));
-    border: 1px solid rgba(255, 255, 255, 0.72);
-    box-shadow: var(--shadow-md);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
 }
 
 .hero-copy {
