@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="glass-container">
+
+        <!-- New CU IMS Navigation -->
+        <nav class="cu-nav">
+            <div class="cu-nav-left">
+                <div class="cu-logo">
+                    <img src="logo.png" alt="CU IMS Logo" class="cu-logo-img">
+                </div>
+                <button class="menu-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="15" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="cu-search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" placeholder="Search & Bookmark your page">
+            </div>
+
+            <div class="cu-nav-right">
+                <button class="icon-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                </button>
+                <button class="icon-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn notification">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                    <span class="dot"></span>
+                </button>
+                <button class="icon-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                    </svg>
+                </button>
+
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Rashpal+Singh&background=000&color=fff" alt="Profile"
+                        class="avatar">
+                    <div class="user-info">
+                        <span class="user-name">Rashpal Singh</span>
+                        <span class="user-id">20BCS12007</span>
+                    </div>
+                    <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-copy">
+                <span class="hero-kicker">Unified CU IMS Workspace</span>
+                <h1 class="page-title">Admin Dashboard</h1>
+                <p class="hero-text">A polished control center for academics, operations, student services, and institutional workflows.</p>
+            </div>
+        </section>
+
+        <!-- Main Grid -->
+        <div class="cards-grid layout-15">
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 4L2 9l10 5 10-5-10-5z"></path>
+                            <path d="M22 9v6"></path>
+                            <path d="M6 11v5a6 3 0 0012 0v-5"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Learning</span>
+                <h3>Academics</h3>
+                <p class="card-desc">Manage courses, curriculum planning, schedules, and faculty coordination efficiently.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 4h7l4 4v12H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path>
+                            <path d="M14 4v4h4"></path>
+                            <path d="M8.5 13h7"></path>
+                            <path d="M8.5 16.5h7"></path>
+                            <path d="M8.5 9.5h3.5"></path>
+                            <path d="M17.5 16l1.5 1.5"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Compliance</span>
+                <h3>Accreditation</h3>
+                <p class="card-desc">Track accreditation standards, audits, compliance records, and documentation progress.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="5" width="16" height="14" rx="3"></rect>
+                            <path d="M8 9h8"></path>
+                            <path d="M8 13h5"></path>
+                            <path d="M16.5 14.5v4"></path>
+                            <path d="M14.5 16.5h4"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Operations</span>
+                <h3>Administration</h3>
+                <p class="card-desc">Handle approvals, records, coordination, and daily institutional operations smoothly.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3.5" y="4.5" width="17" height="15" rx="2.5"></rect>
+                            <path d="M7.5 9.5h9"></path>
+                            <path d="M7.5 13.5h4"></path>
+                            <path d="M15.5 13.5l1.5 1.5 3-3"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Assessment</span>
+                <h3>Examination</h3>
+                <p class="card-desc">Plan exams, manage evaluations, publish results, and streamline grading.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="8" r="3"></circle>
+                            <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5"></path>
+                            <circle cx="17" cy="7" r="2"></circle>
+                            <path d="M14.5 13.5c.7-.9 1.7-1.5 2.5-1.5 2.2 0 4 1.8 4 4"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">People</span>
+                <h3>HRMS</h3>
+                <p class="card-desc">Manage staff records, attendance, leave, profiles, and staffing workflows.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 18V8"></path>
+                            <path d="M10 18V5"></path>
+                            <path d="M16 18v-7"></path>
+                            <path d="M22 18v-4"></path>
+                            <path d="M3 18h19"></path>
+                            <path d="M5 8l5-3 6 6 5-5"></path>
+                            <path d="M18 6h3v3"></path>
+                        </svg>
+                    </div>
+                </div>
+                <span class="card-tag">Growth</span>
+                <h3>Marketing & Admission</h3>
+                <p class="card-desc">Support admissions outreach, campaigns, lead tracking, and enrollment growth.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 4l7 4v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8l7-4z"></path>
+                            <path d="M9 12h6"></path>
+                            <path d="M9 15h4"></path>
+                            <path d="M8 20v-5h8v5"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Support</span>
+                <h3>Institute/Student Support</h3>
+                <p class="card-desc">Provide student assistance, request handling, and centralized support resources.</p>
+            </div>
+
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M12 3v3"></path>
+                            <path d="M6 12a6 6 0 1 1 12 0c0 2.2-1.2 3.7-2.7 5H8.7C7.2 15.7 6 14.2 6 12z"></path>
+                            <path d="M9 17h6"></path>
+                            <path d="M10 20h4"></path>
+                            <path d="M9.5 10.5c.5-.8 1.3-1.2 2.5-1.2 1.1 0 1.9.4 2.5 1.2"></path>
+                            <path d="M5 7l2 1"></path>
+                            <path d="M19 7l-2 1"></path>
+                        </svg>
+                    </div>
+                </div>
+                <span class="card-tag">Ideas</span>
+                <h3>Innovation & Start Up Cell</h3>
+                <p class="card-desc">Encourage innovation projects, startup mentoring, and incubation program development.</p>
+            </div>
+
+
+
+
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19h16"></path>
+                            <path d="M6.5 19V9.5"></path>
+                            <path d="M11 19V9.5"></path>
+                            <path d="M15.5 19V9.5"></path>
+                            <path d="M20 7H4l8-3 8 3z"></path>
+                            <path d="M5 9.5h14"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Finance</span>
+                <h3>Finance & Account</h3>
+                <p class="card-desc">Oversee budgeting, payroll, expense tracking, and accurate financial records.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M3 12h18"></path>
+                            <path d="M12 3c2.5 2.3 4 5.5 4 9s-1.5 6.7-4 9c-2.5-2.3-4-5.5-4-9s1.5-6.7 4-9z"></path>
+                            <path d="M7.5 7.5h9"></path>
+                            <path d="M7.5 16.5h9"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Global</span>
+                <h3>International Affairs</h3>
+                <p class="card-desc">Coordinate global partnerships, exchange opportunities, and international academic initiatives.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 4h10v4l-3.5 4v6.5L12 20l-1.5-1.5V12L7 8V4z"></path>
+                            <path d="M9 8h6"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Careers</span>
+                <h3>Career Development, Placements</h3>
+                <p class="card-desc">Support placements, internships, employer engagement, and career development services.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="2.5"></circle>
+                            <circle cx="6" cy="6" r="2"></circle>
+                            <circle cx="18" cy="6" r="2"></circle>
+                            <circle cx="6" cy="18" r="2"></circle>
+                            <circle cx="18" cy="18" r="2"></circle>
+                            <path d="M8 6h8"></path>
+                            <path d="M6 8v8"></path>
+                            <path d="M18 8v8"></path>
+                            <path d="M8 18h8"></path>
+                            <path d="M8 8l2.5 2.5"></path>
+                            <path d="M16 8l-2.5 2.5"></path>
+                            <path d="M8 16l2.5-2.5"></path>
+                            <path d="M16 16l-2.5-2.5"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Hub</span>
+                <h3>Central</h3>
+                <p class="card-desc">Bring shared tools, services, and resources into one hub.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6.5 4H19v16H6.5A2.5 2.5 0 0 1 4 17.5v-11A2.5 2.5 0 0 1 6.5 4z"></path>
+                            <path d="M8 8h7"></path>
+                            <path d="M8 11h7"></path>
+                            <path d="M8 14h5"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Knowledge</span>
+                <h3>Library</h3>
+                <p class="card-desc">Access digital collections, books, and research resources for learning.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3.5" y="5" width="17" height="11" rx="2"></rect>
+                            <path d="M8 19h8"></path>
+                            <path d="M12 16v3"></path>
+                            <path d="M6.5 8.5h11"></path>
+                            <path d="M6.5 11.5h6"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Systems</span>
+                <h3>IT Infrastructure</h3>
+                <p class="card-desc">Monitor systems, hardware, and network services across campus reliably.</p>
+            </div>
+            <div class="card glass-item" tabindex="0" role="button" aria-haspopup="dialog">
+                <div class="card-top">
+                    <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 17.5L16.8 8.7"></path>
+                            <path d="M15.2 7.1l1.7-1.7a1.7 1.7 0 0 1 2.4 2.4L17.6 9.5"></path>
+                            <path d="M6 19.8l2.9-.8.8-2.9-2.1-2.1-.8 2.9L6 19.8z"></path>
+                            <circle cx="8" cy="7" r="2.4"></circle>
+                            <path d="M6.3 5.3l3.4 3.4"></path>
+                        </svg></div>
+                </div>
+                <span class="card-tag">Sports</span>
+                <h3>Sports</h3>
+                <p class="card-desc">Manage sports facilities, events, and programs promoting wellness together.</p>
+            </div>
+        </div>
+
+        <!-- CU Footer -->
+        <footer class="cu-footer">
+            <div class="footer-top">
+                <div class="cu-logo footer-logo">
+                    <img src="logo.png" alt="CU IMS Logo" class="cu-logo-img">
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg></a>
+                    <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg></a>
+                    <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg></a>
+                    <a href="#" class="social-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4l16 16m0-16L4 20"></path>
+                        </svg></a>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    © 2025 Chandigarh University, Gharuan, Mohali (Punjab). All rights reserved.
+                </div>
+                <div class="footer-bottom-center">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                    General Helpline No: 1800257180
+                </div>
+                <div class="footer-bottom-right">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    staffcare@cumail.in
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <div class="module-modal" id="moduleModal" aria-hidden="true">
+        <div class="module-modal-backdrop" data-close-modal="true"></div>
+        <div class="module-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="module-close" id="modalClose" type="button" aria-label="Close details">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 6L6 18"></path>
+                    <path d="M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <div class="module-dialog-head">
+                <div class="module-dialog-icon" id="modalIcon"></div>
+                <div class="module-dialog-copy">
+                    <span class="module-dialog-tag" id="modalTag"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p class="module-dialog-summary" id="modalSummary"></p>
+                </div>
+            </div>
+
+            <div class="module-dialog-body">
+                <div class="module-panel">
+                    <span class="module-panel-label">Overview</span>
+                    <p id="modalOverview"></p>
+                </div>
+
+                <div class="module-panel">
+                    <span class="module-panel-label">Key Highlights</span>
+                    <ul class="module-highlights" id="modalHighlights"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const moduleDetails = {
+            "Academics": {
+                summary: "Coordinate curriculum, timetable planning, and academic delivery from one focused workspace.",
+                overview: "The Academics module brings courses, curriculum structures, classroom planning, and faculty alignment together so teams can manage the full teaching lifecycle with better visibility and fewer manual gaps.",
+                highlights: [
+                    "Build and maintain academic structures, subjects, and semester plans.",
+                    "Coordinate teaching schedules, sections, and classroom allocations smoothly.",
+                    "Support faculty planning with clearer academic ownership and timelines."
+                ]
+            },
+            "Accreditation": {
+                summary: "Keep compliance records, policies, and evidence organized for institutional reviews.",
+                overview: "The Accreditation module centralizes standards, audit preparation, policy references, and documentation checkpoints so departments can stay ready for reviews without chasing scattered records.",
+                highlights: [
+                    "Track standards, criteria, and compliance milestones in one place.",
+                    "Maintain audit-ready documentation with clearer review history.",
+                    "Reduce manual follow-up during accreditation and inspection cycles."
+                ]
+            },
+            "Administration": {
+                summary: "Manage approvals, records, and routine office workflows with better control.",
+                overview: "The Administration module supports day-to-day institutional operations by bringing records, approvals, office coordination, and process handling into a cleaner operational dashboard.",
+                highlights: [
+                    "Handle recurring approvals and administrative requests efficiently.",
+                    "Keep institutional records easier to access and monitor.",
+                    "Improve coordination across departments and operational teams."
+                ]
+            },
+            "Examination": {
+                summary: "Run exams, evaluation workflows, and result publishing more smoothly.",
+                overview: "The Examination module helps teams plan assessments, manage grading activity, publish results, and reduce delays across the exam cycle with a more structured process.",
+                highlights: [
+                    "Schedule assessments with better visibility across terms.",
+                    "Support evaluation and grading with fewer manual bottlenecks.",
+                    "Publish exam outcomes accurately and on time."
+                ]
+            },
+            "HRMS": {
+                summary: "Support faculty and staff operations through one people-focused workspace.",
+                overview: "The HRMS module organizes employee records, attendance, leave, role details, and staffing workflows so people operations remain consistent, traceable, and easier to manage.",
+                highlights: [
+                    "Maintain employee and faculty profiles in one place.",
+                    "Track attendance, leave, and staffing workflow status clearly.",
+                    "Improve administrative visibility across people operations."
+                ]
+            },
+            "Marketing & Admission": {
+                summary: "Track outreach, campaigns, and applicant growth from a unified dashboard.",
+                overview: "The Marketing and Admission module helps teams manage lead flow, campaign activity, admissions engagement, and enrollment progress with better coordination from inquiry to conversion.",
+                highlights: [
+                    "Monitor campaigns, inquiries, and applicant follow-up activity.",
+                    "Support admissions teams with clearer lead movement visibility.",
+                    "Strengthen enrollment planning across the full funnel."
+                ]
+            },
+            "Institute/Student Support": {
+                summary: "Deliver faster help, requests, and resource access to students.",
+                overview: "The Institute and Student Support module creates a centralized area for assistance requests, service updates, and shared support resources so users can resolve issues more quickly.",
+                highlights: [
+                    "Collect and manage support requests in one responsive space.",
+                    "Improve visibility for service teams and student needs.",
+                    "Offer quicker access to important support resources."
+                ]
+            },
+            "Innovation & Start Up Cell": {
+                summary: "Encourage ideas, mentoring, and incubation through one innovation hub.",
+                overview: "The Innovation and Start Up Cell module supports idea development, startup mentoring, program coordination, and incubation visibility so early-stage initiatives can move forward with structure.",
+                highlights: [
+                    "Track startup programs, mentoring, and innovation initiatives.",
+                    "Create stronger visibility for idea-to-execution journeys.",
+                    "Support students and teams building new ventures."
+                ]
+            },
+            "Finance & Account": {
+                summary: "Monitor budgets, payroll, and financial records with greater clarity.",
+                overview: "The Finance and Account module brings budgeting, payroll tracking, expense control, and accounting records together so finance operations remain more accurate and transparent.",
+                highlights: [
+                    "Track budgeting and expense activity with less manual effort.",
+                    "Support payroll coordination and financial record accuracy.",
+                    "Improve oversight for operational and institutional finances."
+                ]
+            },
+            "International Affairs": {
+                summary: "Manage partnerships, exchanges, and global academic opportunities centrally.",
+                overview: "The International Affairs module supports institutional collaborations, exchange programs, and cross-border engagement efforts so global initiatives can be planned and monitored more effectively.",
+                highlights: [
+                    "Coordinate partnerships and international collaboration touchpoints.",
+                    "Track exchange opportunities and global engagement activity.",
+                    "Strengthen visibility for international academic initiatives."
+                ]
+            },
+            "Career Development, Placements": {
+                summary: "Support placements, internships, and employer engagement with stronger visibility.",
+                overview: "The Career Development and Placements module helps teams manage internship pipelines, employer coordination, and placement support so students are better prepared for professional opportunities.",
+                highlights: [
+                    "Track placement drives, internship programs, and career activity.",
+                    "Improve employer engagement and opportunity coordination.",
+                    "Support student readiness for long-term professional growth."
+                ]
+            },
+            "Central": {
+                summary: "Access shared tools, services, and important resources from one hub.",
+                overview: "The Central module acts as a gateway to commonly used resources, shared services, and institutional utilities, helping teams move faster without jumping between disconnected areas.",
+                highlights: [
+                    "Bring shared services into one accessible central place.",
+                    "Reduce navigation friction across high-use resources.",
+                    "Support quicker daily access for teams and users."
+                ]
+            },
+            "Library": {
+                summary: "Explore books, collections, and research resources in one place.",
+                overview: "The Library module gives users a unified space for physical books, digital materials, and research support so learning resources stay easier to discover and use.",
+                highlights: [
+                    "Access digital and physical learning materials together.",
+                    "Support research and reading through a unified library view.",
+                    "Improve discovery for academic content and collections."
+                ]
+            },
+            "IT Infrastructure": {
+                summary: "Track systems, hardware, and network services across campus reliably.",
+                overview: "The IT Infrastructure module helps teams monitor technology resources, support hardware, and oversee network services so campus systems remain dependable and easier to manage.",
+                highlights: [
+                    "Maintain visibility across core systems and infrastructure health.",
+                    "Support hardware and network service coordination centrally.",
+                    "Strengthen reliability for day-to-day campus technology operations."
+                ]
+            },
+            "Sports": {
+                summary: "Coordinate athletic spaces, events, and wellness programs more effectively.",
+                overview: "The Sports module supports facilities, participation programs, and event coordination so teams can manage athletics activity with clearer organization and a stronger student experience.",
+                highlights: [
+                    "Track sports events, facility use, and participation activity.",
+                    "Support wellness programs and athletic coordination efforts.",
+                    "Create better visibility for sports-related campus operations."
+                ]
+            }
+        };
+
+        const modal = document.getElementById("moduleModal");
+        const modalClose = document.getElementById("modalClose");
+        const modalIcon = document.getElementById("modalIcon");
+        const modalTag = document.getElementById("modalTag");
+        const modalTitle = document.getElementById("modalTitle");
+        const modalSummary = document.getElementById("modalSummary");
+        const modalOverview = document.getElementById("modalOverview");
+        const modalHighlights = document.getElementById("modalHighlights");
+        const cards = document.querySelectorAll(".glass-item");
+        let lastFocusedCard = null;
+
+        function openModuleModal(card) {
+            const title = card.querySelector("h3").textContent.trim();
+            const tag = card.querySelector(".card-tag").textContent.trim();
+            const iconMarkup = card.querySelector(".card-icon").innerHTML;
+            const details = moduleDetails[title];
+
+            if (!details) {
+                return;
+            }
+
+            lastFocusedCard = card;
+            modalIcon.innerHTML = iconMarkup;
+            modalTag.textContent = tag;
+            modalTitle.textContent = title;
+            modalSummary.textContent = details.summary;
+            modalOverview.textContent = details.overview;
+            modalHighlights.innerHTML = details.highlights.map((item) => `<li>${item}</li>`).join("");
+
+            modal.classList.add("is-open");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.classList.add("modal-open");
+            modalClose.focus();
+        }
+
+        function closeModuleModal() {
+            modal.classList.remove("is-open");
+            modal.setAttribute("aria-hidden", "true");
+            document.body.classList.remove("modal-open");
+
+            if (lastFocusedCard) {
+                lastFocusedCard.focus();
+            }
+        }
+
+        cards.forEach((card) => {
+            card.addEventListener("click", () => openModuleModal(card));
+            card.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openModuleModal(card);
+                }
+            });
+        });
+
+        modalClose.addEventListener("click", closeModuleModal);
+        modal.addEventListener("click", (event) => {
+            if (event.target.dataset.closeModal === "true") {
+                closeModuleModal();
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && modal.classList.contains("is-open")) {
+                closeModuleModal();
+            }
+        });
+    </script>
+
+</body>
+
+</html>
